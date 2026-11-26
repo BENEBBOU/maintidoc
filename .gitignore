@@ -1,0 +1,16 @@
+# Environnements et caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+# Secrets
+.env
+# Journaux
+*.log
+
+# Index et artefacts générés (recréés par le pipeline d'ingestion)
+data/qdrant_local/
+data/extraits/
+data/registre_ingestion.json
+data/journal_requetes.jsonl

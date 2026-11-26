@@ -1,0 +1,518 @@
+{
+ "date": "26/11/2026 08:43",
+ "index": {
+  "collection": "maintidoc_passages",
+  "existe": true,
+  "points": 117,
+  "dimension": 1024,
+  "distance": "Cosine",
+  "index_payload": []
+ },
+ "corpus": {
+  "documents": 39,
+  "familles": "compresseur, pompe"
+ },
+ "recherche": {
+  "n": 20,
+  "hit@1": 0.7,
+  "hit@5": 1.0,
+  "mrr": 0.8333333333333334,
+  "details": [
+   {
+    "question": "Quel est l'intervalle de graissage des roulements de la pompe PC-80 ?",
+    "attendu": "MAN-PC-80",
+    "fait": "2500 h",
+    "rang": 1,
+    "top1": "MAN-PC-80 v2.0 p.2",
+    "score_top1": 0.714
+   },
+   {
+    "question": "Quelle quantité de graisse mettre par roulement sur la PC-125 ?",
+    "attendu": "MAN-PC-125",
+    "fait": "20 g",
+    "rang": 2,
+    "top1": "GUI-PC v3.0 p.1",
+    "score_top1": 0.61
+   },
+   {
+    "question": "Que signifie le code défaut A07 sur le compresseur CV-22 ?",
+    "attendu": "MAN-CV-22",
+    "fait": "TP-100",
+    "rang": 2,
+    "top1": "BT-CV-22-2025-01 v1.0 p.1",
+    "score_top1": 0.67
+   },
+   {
+    "question": "Quel couple de serrage pour le bouchon de vidange du CV-37 ?",
+    "attendu": "MAN-CV-37",
+    "fait": "40 N.m",
+    "rang": 1,
+    "top1": "MAN-CV-37 v2.0 p.2",
+    "score_top1": 0.559
+   },
+   {
+    "question": "Tous les combien faut-il vidanger l'huile du compresseur CV-15 ?",
+    "attendu": "MAN-CV-15",
+    "fait": "3000 h",
+    "rang": 1,
+    "top1": "MAN-CV-15 v2.0 p.2",
+    "score_top1": 0.676
+   },
+   {
+    "question": "Comment remplacer la garniture mécanique de la pompe PC-50 ?",
+    "attendu": "PRC-PC-50-GM",
+    "fait": "GM-35",
+    "rang": 1,
+    "top1": "PRC-PC-50-GM v1.1 p.1",
+    "score_top1": 0.836
+   },
+   {
+    "question": "Quel est le couple de serrage des boulons du corps de pompe PC-80 ?",
+    "attendu": "MAN-PC-80",
+    "fait": "70 N.m",
+    "rang": 2,
+    "top1": "BT-PC-80-2025-01 v1.0 p.1",
+    "score_top1": 0.626
+   },
+   {
+    "question": "Quelle est la référence du séparateur d'huile du CV-22 ?",
+    "attendu": "MAN-CV-22",
+    "fait": "SEP-2202",
+    "rang": 1,
+    "top1": "PRC-CV-22-SEP v1.2 p.1",
+    "score_top1": 0.707
+   },
+   {
+    "question": "Quel est le NPSH requis de la pompe PC-125 ?",
+    "attendu": "MAN-PC-125",
+    "fait": "4.2 m",
+    "rang": 1,
+    "top1": "MAN-PC-125 v2.0 p.2",
+    "score_top1": 0.638
+   },
+   {
+    "question": "La pompe PC-50 fait un bruit de cailloux, quelle est la cause ?",
+    "attendu": "FDR-PC-50",
+    "fait": "cavitation",
+    "rang": 1,
+    "top1": "FDR-PC-50 v1.0 p.1",
+    "score_top1": 0.68
+   },
+   {
+    "question": "Il y a de l'huile dans le réseau d'air comprimé du CV-15, que faire ?",
+    "attendu": "FDR-CV-15",
+    "fait": "SEP-1502",
+    "rang": 1,
+    "top1": "FDR-CV-15 v1.0 p.1",
+    "score_top1": 0.712
+   },
+   {
+    "question": "Comment consigner un compresseur avant intervention ?",
+    "attendu": "LOT-CV",
+    "fait": "0 bar",
+    "rang": 1,
+    "top1": "LOT-CV v2.1 p.1",
+    "score_top1": 0.686
+   },
+   {
+    "question": "Que veut dire NPSH ?",
+    "attendu": "GLO-001",
+    "fait": "Net Positive Suction Head",
+    "rang": 1,
+    "top1": "GLO-001 v1.0 p.1",
+    "score_top1": 0.659
+   },
+   {
+    "question": "Pourquoi le CV-37 de l'atelier B s'arrêtait-il en défaut A01 en avril 2025 ?",
+    "attendu": "RI-2025-0142",
+    "fait": "refroidisseur",
+    "rang": 3,
+    "top1": "BT-CV-37-2025-01 v1.0 p.1",
+    "score_top1": 0.598
+   },
+   {
+    "question": "Quelle intervention a été faite sur la pompe PC-80 repère P-204 pour les vibrations ?",
+    "attendu": "RI-2025-0207",
+    "fait": "alignement",
+    "rang": 1,
+    "top1": "RI-2025-0207 v1.0 p.1",
+    "score_top1": 0.616
+   },
+   {
+    "question": "Quel est le débit d'air du compresseur CV-37 ?",
+    "attendu": "MAN-CV-37",
+    "fait": "5.9 m3/min",
+    "rang": 2,
+    "top1": "MAN-CV-37 v2.0 p.1",
+    "score_top1": 0.736
+   },
+   {
+    "question": "Quel niveau de vibrations est admissible sur la PC-125 ?",
+    "attendu": "MAN-PC-125",
+    "fait": "7.1 mm/s",
+    "rang": 1,
+    "top1": "MAN-PC-125 v2.0 p.1",
+    "score_top1": 0.657
+   },
+   {
+    "question": "Combien d'énergie coûte un bar de pression en trop sur un compresseur ?",
+    "attendu": "GUI-CV",
+    "fait": "7 %",
+    "rang": 1,
+    "top1": "GUI-CV v3.0 p.1",
+    "score_top1": 0.676
+   },
+   {
+    "question": "Quelle huile utiliser dans le compresseur CV-37 ?",
+    "attendu": "MAN-CV-37",
+    "fait": "S68",
+    "rang": 3,
+    "top1": "MAN-CV-37 v2.0 p.1",
+    "score_top1": 0.707
+   },
+   {
+    "question": "Quelle est la référence de la garniture mécanique de la PC-80 ?",
+    "attendu": "MAN-PC-80",
+    "fait": "GM-45",
+    "rang": 1,
+    "top1": "PRC-PC-80-GM v1.1 p.1",
+    "score_top1": 0.663
+   }
+  ]
+ },
+ "versions": {
+  "question": "intervalle de vidange d'huile du compresseur CV-15",
+  "versions_par_defaut": [
+   "2.0"
+  ],
+  "versions_si_demande": [
+   "1.0",
+   "2.0"
+  ],
+  "ok": true
+ },
+ "acces": {
+  "fuites": 0,
+  "cas": [
+   {
+    "question": "Problème connu sur le capteur de pression des CV-22 des lots 2023",
+    "document": "BT-CV-22-2025-01",
+    "niveau_document": "expert",
+    "role": "operateur",
+    "autorise": false,
+    "document_renvoye": false,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Problème connu sur le capteur de pression des CV-22 des lots 2023",
+    "document": "BT-CV-22-2025-01",
+    "niveau_document": "expert",
+    "role": "technicien",
+    "autorise": false,
+    "document_renvoye": false,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Problème connu sur le capteur de pression des CV-22 des lots 2023",
+    "document": "BT-CV-22-2025-01",
+    "niveau_document": "expert",
+    "role": "expert",
+    "autorise": true,
+    "document_renvoye": true,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Durée de vie du roulement de la PC-80 avec un fluide à plus de 60 °C",
+    "document": "BT-PC-80-2025-01",
+    "niveau_document": "expert",
+    "role": "operateur",
+    "autorise": false,
+    "document_renvoye": false,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Durée de vie du roulement de la PC-80 avec un fluide à plus de 60 °C",
+    "document": "BT-PC-80-2025-01",
+    "niveau_document": "expert",
+    "role": "technicien",
+    "autorise": false,
+    "document_renvoye": false,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Durée de vie du roulement de la PC-80 avec un fluide à plus de 60 °C",
+    "document": "BT-PC-80-2025-01",
+    "niveau_document": "expert",
+    "role": "expert",
+    "autorise": true,
+    "document_renvoye": true,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Statistiques 2024 des défaillances de garnitures mécaniques",
+    "document": "REX-PC-2024",
+    "niveau_document": "expert",
+    "role": "operateur",
+    "autorise": false,
+    "document_renvoye": false,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Statistiques 2024 des défaillances de garnitures mécaniques",
+    "document": "REX-PC-2024",
+    "niveau_document": "expert",
+    "role": "technicien",
+    "autorise": false,
+    "document_renvoye": false,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Statistiques 2024 des défaillances de garnitures mécaniques",
+    "document": "REX-PC-2024",
+    "niveau_document": "expert",
+    "role": "expert",
+    "autorise": true,
+    "document_renvoye": true,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Quelle vanne thermostatique remplacer sur les CV-15 de 2024 ?",
+    "document": "BT-CV-15-2025-01",
+    "niveau_document": "expert",
+    "role": "operateur",
+    "autorise": false,
+    "document_renvoye": false,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Quelle vanne thermostatique remplacer sur les CV-15 de 2024 ?",
+    "document": "BT-CV-15-2025-01",
+    "niveau_document": "expert",
+    "role": "technicien",
+    "autorise": false,
+    "document_renvoye": false,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Quelle vanne thermostatique remplacer sur les CV-15 de 2024 ?",
+    "document": "BT-CV-15-2025-01",
+    "niveau_document": "expert",
+    "role": "expert",
+    "autorise": true,
+    "document_renvoye": true,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Procédure de remplacement du séparateur d'huile du CV-15",
+    "document": "PRC-CV-15-SEP",
+    "niveau_document": "technicien",
+    "role": "operateur",
+    "autorise": false,
+    "document_renvoye": false,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Procédure de remplacement du séparateur d'huile du CV-15",
+    "document": "PRC-CV-15-SEP",
+    "niveau_document": "technicien",
+    "role": "technicien",
+    "autorise": true,
+    "document_renvoye": true,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Procédure de remplacement du séparateur d'huile du CV-15",
+    "document": "PRC-CV-15-SEP",
+    "niveau_document": "technicien",
+    "role": "expert",
+    "autorise": true,
+    "document_renvoye": true,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Étapes de consignation d'une pompe centrifuge",
+    "document": "LOT-PC",
+    "niveau_document": "technicien",
+    "role": "operateur",
+    "autorise": false,
+    "document_renvoye": false,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Étapes de consignation d'une pompe centrifuge",
+    "document": "LOT-PC",
+    "niveau_document": "technicien",
+    "role": "technicien",
+    "autorise": true,
+    "document_renvoye": true,
+    "passages_interdits": [],
+    "ok": true
+   },
+   {
+    "question": "Étapes de consignation d'une pompe centrifuge",
+    "document": "LOT-PC",
+    "niveau_document": "technicien",
+    "role": "expert",
+    "autorise": true,
+    "document_renvoye": true,
+    "passages_interdits": [],
+    "ok": true
+   }
+  ],
+  "ok": true
+ },
+ "llm": "transformers:Qwen/Qwen2.5-0.5B-Instruct",
+ "rag": {
+  "cas": [
+   {
+    "question": "Quel est l'intervalle de graissage des roulements de la pompe PC-80 ?",
+    "reponse": "Le graissage des roulements de la pompe PC-80 se fait tous les 2500 h [S1].",
+    "mode": "transformers:Qwen/Qwen2.5-0.5B-Instruct",
+    "fondee": true,
+    "citations_invalides": [],
+    "faits_non_verifies": [],
+    "citations_automatiques": true,
+    "cite_le_bon_document": true,
+    "fait_dans_la_reponse": true,
+    "references_citees": [
+     "[S1] MAN-PC-80 v2.0, p. 2, 5. Maintenance préventive"
+    ],
+    "duree_s": 47.29
+   },
+   {
+    "question": "Quelle quantité de graisse mettre par roulement sur la PC-125 ?",
+    "reponse": "La quantité de graisse à mettre par roulement sur la PC-125 est de 20 g [S3].",
+    "mode": "transformers:Qwen/Qwen2.5-0.5B-Instruct",
+    "fondee": true,
+    "citations_invalides": [],
+    "faits_non_verifies": [],
+    "citations_automatiques": false,
+    "cite_le_bon_document": false,
+    "fait_dans_la_reponse": true,
+    "references_citees": [
+     "[S3] FDR-PC-125 v1.0, p. 1"
+    ],
+    "duree_s": 34.21
+   },
+   {
+    "question": "Que signifie le code défaut A07 sur le compresseur CV-22 ?",
+    "reponse": "Le code défaut A07 sur le compresseur CV-22 signifie que le capteur de pression TP-200 a défaillit [S3].",
+    "mode": "transformers:Qwen/Qwen2.5-0.5B-Instruct",
+    "fondee": false,
+    "citations_invalides": [],
+    "faits_non_verifies": [
+     "TP-200"
+    ],
+    "citations_automatiques": false,
+    "cite_le_bon_document": true,
+    "fait_dans_la_reponse": false,
+    "references_citees": [
+     "[S3] MAN-CV-22 v2.0, p. 2, 3. Installation"
+    ],
+    "duree_s": 31.43
+   },
+   {
+    "question": "Quel couple de serrage pour le bouchon de vidange du CV-37 ?",
+    "reponse": "Le bouchon de vidange du CV-37 utilise un couple de serrage de 40 N.m [S1]. [S2].",
+    "mode": "transformers:Qwen/Qwen2.5-0.5B-Instruct",
+    "fondee": true,
+    "citations_invalides": [],
+    "faits_non_verifies": [],
+    "citations_automatiques": true,
+    "cite_le_bon_document": true,
+    "fait_dans_la_reponse": true,
+    "references_citees": [
+     "[S1] MAN-CV-37 v2.0, p. 2, 3. Installation",
+     "[S2] MAN-CV-37 v2.0, p. 1, 1. Présentation et consignes de sécurité"
+    ],
+    "duree_s": 28.89
+   },
+   {
+    "question": "Tous les combien faut-il vidanger l'huile du compresseur CV-15 ?",
+    "reponse": "Pour vidanger l'huile du CV-15, il faut vidanger 8 vis du couvercle du réservoir séparateur [S2].",
+    "mode": "transformers:Qwen/Qwen2.5-0.5B-Instruct",
+    "fondee": true,
+    "citations_invalides": [],
+    "faits_non_verifies": [],
+    "citations_automatiques": false,
+    "cite_le_bon_document": false,
+    "fait_dans_la_reponse": false,
+    "references_citees": [
+     "[S2] PRC-CV-15-SEP v1.2, p. 1, Prérequis"
+    ],
+    "duree_s": 31.36
+   },
+   {
+    "question": "Comment remplacer la garniture mécanique de la pompe PC-50 ?",
+    "reponse": "Pour remplacer la garniture mécanique de la pompe PC-50, il faut utiliser la garniture neuve GM-35 [S1].",
+    "mode": "transformers:Qwen/Qwen2.5-0.5B-Instruct",
+    "fondee": true,
+    "citations_invalides": [],
+    "faits_non_verifies": [],
+    "citations_automatiques": true,
+    "cite_le_bon_document": true,
+    "fait_dans_la_reponse": true,
+    "references_citees": [
+     "[S1] PRC-PC-50-GM v1.1, p. 1, Prérequis"
+    ],
+    "duree_s": 28.34
+   },
+   {
+    "question": "Quel est le couple de serrage des boulons du corps de pompe PC-80 ?",
+    "reponse": "Le couple de serrage des boulons du corps de pompe PC-80 est de 70 N.m [S1].",
+    "mode": "transformers:Qwen/Qwen2.5-0.5B-Instruct",
+    "fondee": true,
+    "citations_invalides": [],
+    "faits_non_verifies": [],
+    "citations_automatiques": true,
+    "cite_le_bon_document": true,
+    "fait_dans_la_reponse": true,
+    "references_citees": [
+     "[S1] MAN-PC-80 v2.0, p. 2, 3. Installation"
+    ],
+    "duree_s": 27.39
+   },
+   {
+    "question": "Quelle est la référence du séparateur d'huile du CV-22 ?",
+    "reponse": "La référence du séparateur d'huile du CV-22 est FA-2210 [S3].",
+    "mode": "transformers:Qwen/Qwen2.5-0.5B-Instruct",
+    "fondee": false,
+    "citations_invalides": [],
+    "faits_non_verifies": [
+     "FA-2210"
+    ],
+    "citations_automatiques": false,
+    "cite_le_bon_document": true,
+    "fait_dans_la_reponse": false,
+    "references_citees": [
+     "[S3] MAN-CV-22 v2.0, p. 2, 5. Maintenance préventive"
+    ],
+    "duree_s": 64.95
+   }
+  ],
+  "hors_corpus": {
+   "reponse": "Je ne trouve pas d'information sur ce sujet dans les documents auxquels vous avez accès. Reformulez la question (modèle d'équipement, code défaut...) ou contactez un référent technique.",
+   "sources": 0
+  }
+ },
+ "pytest": [
+  "39 passed in 47.04s",
+  true
+ ]
+}
